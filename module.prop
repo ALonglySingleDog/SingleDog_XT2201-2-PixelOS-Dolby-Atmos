@@ -1,0 +1,6 @@
+id=DolbyAtmosSpatialSoundLunaris
+name=单身狗XT2201-2 PixelOS杜比全景声模块
+version=0.1
+versionCode=1
+author=单身狗的寂寞
+description=适用于 XT2201-2 PixelOS 16.2（Android 16）。集成 4.6.2 杜比全景声与空间音效，以及适配自原厂 Android 14 的 Dolby Codec2 软件解码器，支持 AC-3、E-AC-3、E-AC-3 JOC 和 AC-4。

@@ -1,0 +1,4 @@
+# PixelOS hiphi has no separate hal_dms_default domain. As in 4.6.2 allow
+# lookup only for the existing DMS clients; no wildcard or untrusted-app grants.
+allow { system_app priv_app audioserver hal_audio_default } default_android_hwservice hwservice_manager find
+allow mediacodec default_android_hwservice hwservice_manager find

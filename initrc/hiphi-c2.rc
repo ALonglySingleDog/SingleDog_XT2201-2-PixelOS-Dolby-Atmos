@@ -1,0 +1,11 @@
+on zygote-start
+    start hiphi_dolby_c2
+
+service hiphi_dolby_c2 /vendor/bin/hw/vendor.dolby.media.c2@1.0-service
+    class hal
+    disabled
+    oneshot
+    user mediacodec
+    group camera mediadrm drmrpc
+    ioprio rt 4
+    seclabel u:r:mediacodec:s0
